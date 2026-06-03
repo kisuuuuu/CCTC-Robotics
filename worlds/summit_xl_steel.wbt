@@ -1,0 +1,706 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/WallPlug.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/tools/protos/ElectricalPlug.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/school_furniture/protos/Clock.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/panels/protos/Panel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GlossyPaint.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/conveyors/protos/ConveyorBelt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/CorrugatedMetal.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/PlasticCrate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/manhole/protos/SquareManhole.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/BrushedAluminium.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/Monitor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/Keyboard.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/DesktopComputer.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/ComputerMouse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/valves/protos/LeverValve.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPalletStack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/ThreadMetalPlate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GalvanizedMetal.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR3e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotiq/protos/Robotiq3fGripper.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR10e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/Can.proto"
+
+WorldInfo {
+  info [
+    "This simulation enables to move around a Summit-XL Steel moving in an industrial environment using the keyboard"
+  ]
+  title "Simulation of Robotnik Automation's Summit-XL Steel robot"
+  contactProperties [
+    ContactProperties {
+      material1 "InteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation -0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+      softCFM 0.0001
+    }
+    ContactProperties {
+      material1 "ExteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation 0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+      softCFM 0.0001
+    }
+    ContactProperties {
+      material1 "slope"
+      coulombFriction [
+        0.5
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.36000725116549803 -0.11925759431310957 0.9252958474492966 3.801676604748625
+  position 14.994391020006208 11.599695067813553 13.563003068590698
+  exposure 1.7
+}
+TexturedBackground {
+  texture "factory"
+}
+WallPlug {
+  translation -8.6 -6.499 0.2
+  rotation 0 0 1 1.5708
+}
+WallPlug {
+  translation -8.68 -6.499 0.2
+  rotation 0 0 1 1.5708
+  name "wall plug(1)"
+}
+ElectricalPlug {
+  translation -8.68 -6.45 0.2
+  rotation 0.7071072811865696 -0.7071062811861719 0 3.14159
+  cablePath [
+    0 0 0
+    -0.05 0 0
+    -0.05 0.1 0
+    -0.05 0.2 0.05
+    -0.05 0.5 0.19
+    -0.05 0.8 0.19
+    -0.066 0.818 0.19
+    -0.071 0.818 0.19
+  ]
+  enablePhysics FALSE
+}
+Clock {
+  translation 0 -6.489 1.8
+  rotation 0 0 1 1.5708
+}
+Panel {
+  translation -9.49612 6.47029 0.0051231
+  rotation 0 0 1 -1.5707953071795862
+  size 0.05 1.6 1.7
+}
+Panel {
+  translation -7.9 6.47029 0.0051231
+  rotation 0 0 1 -1.5707953071795862
+  name "panel_1"
+  size 0.05 1.6 1.7
+}
+Panel {
+  translation -9.47 4.85 0
+  name "panel_2"
+  size 0.05 1.6 1.7
+}
+Panel {
+  translation -9.47 3.25 0
+  name "panel(3)"
+  size 0.05 1.6 1.7
+}
+Cabinet {
+  hidden position_6_0 9.6067440198995e-06
+  hidden translation_7 -2.8676130898958917e-06 -1.3774259510768161e-11 0
+  hidden rotation_7 0 0 1 9.606754468226913e-06
+  hidden position_10_0 -1.440847508672524e-05
+  hidden translation_11 -6.451394719858003e-06 4.647726647988293e-11 0
+  hidden rotation_11 0 0 -1 1.4408459737252448e-05
+  translation -9.444 5.665 -4.197e-22
+  name "cabinet(5)"
+  rowsHeights [
+    0.24, 0.2, 0.2
+  ]
+  columnsWidths [
+    0.6, 0.4, 0.5
+  ]
+  layout [
+    "RightSidedDoor (1, 1,  1, 3, 1.5)"
+    "LeftSidedDoor (2, 1, 2, 3, 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+Cabinet {
+  translation 2.01309 5.34773 -7.01661e-14
+  rotation 0 0 1 3.14159
+  name "cabinet(6)"
+  rowsHeights [
+    0.24, 0.2, 0.2
+  ]
+  columnsWidths [
+    0.8, 0.8
+  ]
+  layout [
+    "Drawer(1, 1, 1, 1 1.5)"
+    "Drawer(1, 2, 1, 1 1.5)"
+    "Drawer(1, 3, 1, 1 1.5)"
+    "Drawer(2, 1, 1, 1 1.5)"
+    "Drawer(2, 2, 1, 1 1.5)"
+    "Drawer(2, 3, 1, 1 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+Cabinet {
+  hidden position_6_0 1.2807843380783037e-05
+  hidden translation_7 -5.0975216654122815e-06 -3.2644220659960865e-11 0
+  hidden rotation_7 0 0 0.9999999999999999 1.2807857941461389e-05
+  hidden position_10_0 -1.2807843380507063e-05
+  hidden translation_11 -5.097521665302444e-06 3.2644220659960865e-11 0
+  hidden rotation_11 0 0 -0.9999999999999999 1.2807857941461389e-05
+  translation 2.01309 3.68773 -7.01661e-14
+  rotation 0 0 1 3.14159
+  name "cabinet(7)"
+  rowsHeights [
+    0.24, 0.2, 0.2
+  ]
+  columnsWidths [
+    0.8, 0.4, 0.4
+  ]
+  layout [
+    "RightSidedDoor (1, 1,  1, 3, 1.5)"
+    "LeftSidedDoor (2, 1, 2, 3, 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+Sink {
+  translation -9.27377 6.09349 0.74
+}
+Cabinet {
+  hidden position_6_0 8.006341957492224e-06
+  hidden translation_7 -1.9915775619049136e-06 -7.972650317711327e-12 0
+  hidden rotation_7 0 0 1 8.00634828787026e-06
+  hidden position_10_0 -8.006341957272102e-06
+  hidden translation_11 -1.991577561850158e-06 7.972650317711327e-12 0
+  hidden rotation_11 0 0 -1 8.00634828787026e-06
+  translation -9.49 -4.737 0
+  name "cabinet(2)"
+  depth 0.7
+  columnsWidths [
+    0.5, 0.25, 0.25
+  ]
+  layout [
+    "RightSidedDoor (1, 1, 1, 5, 1.5)"
+    "LeftSidedDoor (2, 1, 2, 5, 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+Cabinet {
+  hidden position_6_0 8.006341957498343e-06
+  hidden translation_7 -1.9915775619064353e-06 -7.972650317711327e-12 0
+  hidden rotation_7 0 0 1 8.00634828787026e-06
+  hidden position_10_0 -8.006341957272282e-06
+  hidden translation_11 -1.991577561850203e-06 7.972650317711327e-12 0
+  hidden rotation_11 0 0 -1 8.00634828787026e-06
+  translation -9.49 -5.8 0
+  name "cabinet(3)"
+  depth 0.7
+  columnsWidths [
+    0.5, 0.25, 0.25
+  ]
+  layout [
+    "RightSidedDoor (1, 1, 1, 5, 1.5)"
+    "LeftSidedDoor (2, 1, 2, 5, 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+Cabinet {
+  hidden position_6_0 8.006341957645007e-06
+  hidden translation_7 -1.9915775619429183e-06 -7.972650317711327e-12 0
+  hidden rotation_7 0 0 1 8.00634828787026e-06
+  hidden position_10_0 -8.006341957271533e-06
+  hidden translation_11 -1.9915775618500166e-06 7.972650317711327e-12 0
+  hidden rotation_11 0 0 -1 8.00634828787026e-06
+  translation -9.49 -3.68 0
+  name "cabinet(4)"
+  depth 0.7
+  columnsWidths [
+    0.5, 0.25, 0.25
+  ]
+  layout [
+    "RightSidedDoor (1, 1, 1, 5, 1.5)"
+    "LeftSidedDoor (2, 1, 2, 5, 1.5)"
+  ]
+  primaryAppearance GlossyPaint {
+    baseColor 0.729 0.741 0.713
+  }
+  secondaryAppearance GlossyPaint {
+    baseColor 0.1 0.3 0.8
+  }
+}
+SquareManhole {
+  translation 0.560459 -1.782 -0.03
+  rotation 0 0 1 3.14159
+}
+Monitor {
+  translation 2.520237 2.108887 0.7
+  rotation 0 0 -1 1.309
+}
+Keyboard {
+  translation 2.594212 1.8802 0.7
+  rotation 0 0 1 1.83259
+}
+DesktopComputer {
+  translation 2.331033 2.125086 0
+  rotation 0 0 1 -1.5707953071795862
+}
+ComputerMouse {
+  translation 2.94663 1.914183 0.7
+  rotation 0 0 1 1.309
+  mass 0
+}
+Table {
+  translation -1.419911 -0.81333 0
+  rotation 0 0 1 -1.5707953071795862
+  name "table(1)"
+  size 1.8 0.8 0.7
+  feetSize 0.05 0.05
+  trayAppearance PBRAppearance {
+    baseColor 0.926 0.912 0.698
+    roughness 0.8
+    metalness 0
+  }
+  legAppearance BrushedAluminium {
+    colorOverride 0.333 0.341 0.325
+  }
+}
+LeverValve {
+  hidden position_0_0 -1.600000249624145e-06
+  hidden translation_1 0 3.200000499246925e-08 -2.5597579611513765e-14
+  hidden rotation_1 -0.9999999999999999 0 0 1.599915687021006e-06
+  translation -0.73 -0.83 0.502
+  rotation 0 0 1 3.14159
+}
+WoodenPalletStack {
+  translation 2.8 -0.23 0
+  rotation 0 0 1 1.5708
+  palletNumber 5
+  palletSize 0.8 1 0.11
+}
+RectangleArena {
+  floorSize 19 13
+  floorAppearance ThreadMetalPlate {
+  }
+  wallThickness 0.3
+  wallHeight 2.5
+  wallAppearance Roughcast {
+    textureTransform TextureTransform {
+      scale 2 1
+    }
+  }
+}
+Pose {
+  translation 1.77 6.5 1.05
+  rotation 1 0 0 1.5707963267948966
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.23 0.3 0.01
+      }
+    }
+  ]
+}
+SolidBox {
+  translation -0.135 -0.0323 0.305
+  rotation 1 0 0 1.5707963267948966
+  size 1.5 0.61 0.4
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 1.015 -0.0323 0.45
+  rotation 1 0 0 1.5707963267948966
+  name "box(5)"
+  size 0.8 0.91 0.4
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 0.8 0.329556 0.819996
+  rotation 1 0 0 2.617993326794896
+  name "box(6)"
+  size 0.3 0.5 0.02
+  contactMaterial "slope"
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 0.96 0.339556 0.837316
+  rotation 0.694746421648147 -0.1861573591797 -0.694746606490694 2.773491823864185
+  name "box(7)"
+  size 0.05 0.5 0.02
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 0.64 0.339556 0.837316
+  rotation 0.694746421648147 -0.1861573591797 -0.694746606490694 2.773491823864185
+  name "box(8)"
+  size 0.05 0.5 0.02
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 0.64 0.239196 0.583496
+  rotation 0.654654231301536 0.377963904659711 -0.654653438250637 3.86432712001869
+  name "box(9)"
+  size 0.05 0.5 0.02
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 0.96 0.239196 0.583496
+  rotation 0.654654231301536 0.377963904659711 -0.654653438250637 3.86432712001869
+  name "box(10)"
+  size 0.05 0.5 0.02
+  appearance GalvanizedMetal {
+  }
+}
+SolidBox {
+  translation 1.77 -0.11 0.375
+  name "box(2)"
+  size 0.2 0.18 0.75
+  appearance CorrugatedMetal {
+    textureTransform TextureTransform {
+      scale 0.7 0.7
+    }
+  }
+}
+SolidBox {
+  translation 1.77 2.43 0.375
+  name "box(3)"
+  size 0.2 0.18 0.75
+  appearance CorrugatedMetal {
+    textureTransform TextureTransform {
+      scale 0.7 0.7
+    }
+  }
+}
+UR3e {
+  hidden position_0_0 4.907306597497679e-05
+  hidden rotation_1 0 0 1 4.9073069101987407e-05
+  hidden position_1_0 2.765001850695632e-05
+  hidden rotation_2 0 1 0 1.5708236500185069
+  hidden position_2_0 1.283305009549593e-05
+  hidden rotation_3 0 1 0 1.2833040589033527e-05
+  hidden position_3_0 1.1433246972003831e-05
+  hidden rotation_4 0 1 0 1.570807433246972
+  hidden position_4_0 -5.742473307502118e-06
+  hidden rotation_5 0 0 -1 5.742498442894774e-06
+  hidden position_5_0 -5.831458581795346e-06
+  hidden rotation_6 0 -1 0 5.8314395439790665e-06
+  hidden position_7_0 1.8335760926459073e-07
+  hidden position_7_1 1.8335759672286918e-07
+  hidden position_7_2 0.04949978676922672
+  hidden rotation_8 0.7068252250603849 0.7073882252405276 3.0648018600924145e-06 3.1415981297049878
+  hidden position_8_0 0.04949978674899491
+  hidden rotation_9 0 0 -0.9999999999999999 2.1283115233608642e-07
+  hidden position_9_0 -3.100695611379933e-08
+  hidden rotation_10 0 0 -1 0.5200000310069562
+  hidden position_10_0 -0.05230000000004413
+  hidden rotation_12 0.7068252250603849 0.7073882252405276 3.064801855660011e-06 3.141598129704979
+  hidden position_12_0 0.04950021323153417
+  hidden rotation_13 0 0 1 2.1073424255447025e-07
+  hidden position_13_0 3.1004050176285966e-08
+  hidden rotation_14 0 0 -1 0.5199999689959502
+  hidden position_14_0 -0.05230000000004491
+  hidden rotation_16 0 0 -0.9999999999999999 2.1283115233608642e-07
+  hidden position_16_0 -3.1004022460479064e-08
+  hidden rotation_17 0 0 -1 0.5200000310040221
+  hidden position_17_0 -0.05229999999995483
+  translation 1.30296 0.079391 0.91
+  rotation 1 0 0 0
+  controller "ure_can_grasper"
+  controllerArgs [
+    "3"
+  ]
+  selfCollision FALSE
+  toolSlot [
+    Robotiq3fGripper {
+    }
+    DistanceSensor {
+      translation 0 0.1 0
+      rotation 0 0 1 1.570796
+    }
+  ]
+}
+UR5e {
+  hidden position_0_0 -0.0001257100175928727
+  hidden rotation_1 0 0 -1 0.00012571001823494333
+  hidden position_1_0 7.467389007784729e-05
+  hidden rotation_2 0 1 0 1.570870673890078
+  hidden position_2_0 2.4389067074301804e-05
+  hidden rotation_3 0 1 0 2.4389063334963084e-05
+  hidden position_3_0 1.7299508734787666e-05
+  hidden rotation_4 0 1 0 1.5708132995087347
+  hidden position_4_0 -6.494159216607898e-06
+  hidden rotation_5 0 0 -0.9999999999999999 6.49417154693944e-06
+  hidden position_5_0 -6.4254970624233465e-06
+  hidden rotation_6 0 -0.9999999999999999 0 6.4254940541405714e-06
+  hidden position_7_0 1.8336903205406766e-07
+  hidden position_7_1 1.833690335051238e-07
+  hidden position_7_2 0.049499786781695
+  hidden rotation_8 0.7068252250603848 0.7073882252405276 3.064805897051105e-06 3.141598129713068
+  hidden position_8_0 0.04949978674901728
+  hidden rotation_9 0 0 -1 2.1283115233608642e-07
+  hidden position_9_0 -3.1006830880642156e-08
+  hidden rotation_10 0 0 -1 0.520000031006831
+  hidden position_10_0 -0.05229999999990862
+  hidden rotation_12 0.7068252250603848 0.7073882252405276 3.0648058975639266e-06 3.141598129713069
+  hidden position_12_0 0.04949978674911049
+  hidden rotation_13 0 0 -1 2.1073424255447025e-07
+  hidden position_13_0 -3.100681755796586e-08
+  hidden rotation_14 0 0 -1 0.5200000310068171
+  hidden position_14_0 -0.05229999999990872
+  hidden rotation_16 0 0 -1 2.1283115233608642e-07
+  hidden position_16_0 -3.1002278912020986e-08
+  hidden rotation_17 0 0 -1 0.5200000310022792
+  hidden position_17_0 -0.05230000000009052
+  translation 0 0 0.61
+  rotation 5.9116741e-08 0 -0.999999999999998 1.570796267678159
+  controller "ure_can_grasper"
+  selfCollision FALSE
+  toolSlot [
+    Robotiq3fGripper {
+    }
+    DistanceSensor {
+      translation 0 0.1 0
+      rotation 0 0 1 1.570796
+    }
+  ]
+}
+UR10e {
+  hidden position_0_0 0.00024050226671381054
+  hidden rotation_1 0 0 1 0.00024050226750645557
+  hidden position_1_0 0.00014299251968842385
+  hidden rotation_2 0 1 0 1.5709389925196882
+  hidden position_2_0 3.861287719460595e-05
+  hidden rotation_3 0 1 0 3.86128738499509e-05
+  hidden position_3_0 2.1415259069062455e-05
+  hidden rotation_4 0 1 0 1.5708174152590688
+  hidden position_4_0 6.9881539320305385e-06
+  hidden rotation_5 0 0 0.9999999999999999 6.988183887851097e-06
+  hidden position_5_0 -6.73324299051619e-06
+  hidden rotation_6 0 -1 0 6.733214630116584e-06
+  hidden position_7_0 1.8336832886761215e-07
+  hidden position_7_1 1.833683248758827e-07
+  hidden position_7_2 0.04950021329579141
+  hidden rotation_8 0.7068252250603848 0.7073882252405276 3.064805648536092e-06 3.1415981297125706
+  hidden position_8_0 0.049500213169539564
+  hidden rotation_9 0 0 0.9999999999999999 2.1073424255447025e-07
+  hidden position_9_0 3.0994946229334716e-08
+  hidden rotation_10 0 0 -1 0.5199999690050539
+  hidden position_10_0 -0.052300000000175664
+  hidden rotation_12 0.7068252250603848 0.7073882252405276 3.064805647125364e-06 3.141598129712568
+  hidden position_12_0 0.04950021316967124
+  hidden rotation_13 0 0 1 2.1283115233608642e-07
+  hidden position_13_0 3.09949642984007e-08
+  hidden rotation_14 0 0 -1 0.5199999690050356
+  hidden position_14_0 -0.05230000000017567
+  hidden rotation_16 0 0 1 2.1283115233608642e-07
+  hidden position_16_0 3.101357758791525e-08
+  hidden rotation_17 0 0 -1 0.5199999689864226
+  hidden position_17_0 -0.05229999999982449
+  translation -0.56 -0.1 0.61
+  rotation -1.18233471e-07 0 -0.999999999999993 1.570796445028382
+  controller "ure_can_grasper"
+  selfCollision FALSE
+  toolSlot [
+    Robotiq3fGripper {
+    }
+    DistanceSensor {
+      translation 0 0.1 0
+      rotation 0 0 1 1.570796
+    }
+  ]
+}
+ConveyorBelt {
+  hidden translation_1 -8.881784197001252e-16 -4.440892098500626e-16 0.44998430399999984
+  hidden rotation_1 1.5409985397087925e-26 1.64054349282622e-25 -1 8.470329472543003e-22
+  translation 3.18 -1.05 0
+  rotation 0 0 1 3.14159
+  size 8 0.7 0.6
+  appearance CorrugatedMetal {
+    textureTransform TextureTransform {
+      scale 6 3.1
+    }
+  }
+  borderHeight 0
+  speed 0.2
+}
+ConveyorBelt {
+  hidden translation_1 -8.881784197001252e-16 4.440892098500626e-16 0.11248430399999976
+  hidden rotation_1 5.633533966864689e-35 1.3151063009438602e-32 1 6.661338147750939e-16
+  translation 1.77 2.55 0.75
+  rotation 0 0 1 -1.5707953071795862
+  name "conveyor belt(2)"
+  size 8 0.15 0.15
+  appearance CorrugatedMetal {
+    textureTransform TextureTransform {
+      scale 6 3.1
+    }
+  }
+  borderHeight 0
+  speed 0.2
+}
+ConveyorBelt {
+  hidden translation_1 -8.064465914424372e-09 3.975696993840927e-09 0.1873603058352988
+  hidden rotation_1 0.05249279143232866 0.9986213006575554 -6.870701777150037e-05 3.105064718272526e-05
+  translation 0 0.69 0
+  name "conveyor belt(1)"
+  size 6 0.5 0.25
+  appearance CorrugatedMetal {
+    textureTransform TextureTransform {
+      scale 6 3.1
+    }
+  }
+  borderHeight 0
+  speed 0
+  timer 90
+}
+PlasticCrate {
+  translation 0.22000340693632156 0.680001906197365 0.2487743699730154
+  rotation 0.994608981348808 -0.10369324017949745 -0.0008283485761382803 0.0013498686103229178
+  size 0.6 0.45 0.4
+  mass 1
+}
+PlasticCrate {
+  translation -0.40999616499757974 0.6799979948573021 0.2489312463432297
+  rotation 0.8623570090216812 0.5062993497488331 -0.0011650901634502123 0.0004128359995049618
+  name "plastic crate(1)"
+  size 0.6 0.45 0.4
+  mass 1
+}
+PlasticCrate {
+  translation 0.8361419934650189 0.6850542526878842 0.24875527080656276
+  rotation -0.0809303671203734 0.015215466216013298 -0.9966036149169795 0.017281078268833284
+  name "plastic crate(4)"
+  size 0.6 0.45 0.4
+  mass 1
+}
+Can {
+  translation 1.078512148011312 0.7888497242405651 0.2940191142542533
+  rotation -0.9373426401152608 -0.17826931417694925 0.29934733445386336 -1.6678137725154665
+  name "can(14)"
+}
+Can {
+  translation 0.986256196804367 0.7626303282316126 0.29408104549422004
+  rotation -0.655851386142562 0.3829008151081539 0.650573535493407 2.397552388970068
+  name "can(15)"
+}
+Can {
+  translation 0.684684043170892 0.7637119893969156 0.29416246060493895
+  rotation -0.39675394709146744 -0.6457583819674548 -0.6523667814857803 2.408844086079347
+  name "can(16)"
+}
+Can {
+  translation 0.8264709767897755 0.833249883496614 0.2940269433105142
+  rotation 0.21018645592080606 -0.692927662190641 -0.6896904441258151 -2.713737670823208
+  name "can(17)"
+}
+Can {
+  translation 0.7576056351875213 0.7903527306443286 0.29410505244233764
+  rotation -0.12645218833096614 -0.7228327548418066 0.6793545853191209 -2.595702200808526
+  name "can(18)"
+}
+Can {
+  translation 0.13743961729983709 0.5791287528184129 0.32369886086787525
+  rotation -0.00028779558689284176 0.00023229278464236106 -0.9999999316068788 3.0206129630632654
+  name "can(13)"
+}
+Can {
+  translation -0.37825688201485347 0.6578695094867109 0.32398804076983406
+  rotation -0.00012010241029914057 0.0007784015435105422 -0.999999689833176 -3.12929084078533
+  name "can(4)"
+}
+Can {
+  translation 0.22998935007566176 0.6004529098913658 0.29414432725816475
+  rotation -0.6501743255949107 0.6001798866284813 0.46589424768269716 -1.8523671538891158
+  name "can(1)"
+}
+Can {
+  translation -0.3778932721562804 0.5938619722010732 0.3239455272524192
+  rotation 0.06857587218763068 0.997644291020346 0.001793975534054877 3.1404943253762627
+  name "can(5)"
+}
+Can {
+  translation 0.28900065705112155 0.5207202252268516 0.29404575805399863
+  rotation -0.1505214633307441 0.8884155048061112 0.43366021249000275 -1.8041533598113828
+  name "can(2)"
+}
+Can {
+  translation -0.3861921538417116 0.7588092754325167 0.3240246843193148
+  rotation 0.0005340318676644023 0.0004499551408492259 -0.9999997561751381 2.4495930572399525
+  name "can(6)"
+}
+Can {
+  translation 0.3525929280992041 0.5970130016260298 0.32375037653519295
+  rotation -0.0004232490138945272 -0.00010483829185899203 0.9999999049345979 -2.5759623496848385
+  name "can(3)"
+}
+Can {
+  translation -0.3808033131368935 0.5788532835488479 0.44600843106851407
+  rotation 0.056327269791755716 0.9984088449671711 0.0026489562333233095 3.1402056846906983
+  name "can(7)"
+}
+Can {
+  translation -0.02097183156421145 0.6090260136552668 0.29412074285619044
+  rotation 0.27800916570359274 -0.6667501288685435 0.6914876495199124 2.735863630950289
+  name "can(8)"
+}
